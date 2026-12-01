@@ -145,7 +145,7 @@ $ git checkout main
 $ git pull
 ```
 
-##### Verify everything is OK
+##### Check the project's consistency
 Make sure that you are not using an RC or SNAPSHOT version of the PowSyBl dependencies.
 Using the following command, you should only have your repo version:
 ```shell
@@ -332,8 +332,8 @@ You shall then follow the steps described below in [Publishing a release](#publi
 
 ### Publishing a release
 
-#### Verify your workspace is clear
-**Before creating your local release, please make sure that your local repository state is clean.**
+#### Verify your workspace is clean
+Before creating your local release, please make sure that your local repository state is clean.
 
 The following command MUST return that your **branch is up-to-date** and that there are **no uncommited files**: 
 ```shell
