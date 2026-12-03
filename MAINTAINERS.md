@@ -9,7 +9,7 @@ The PowSyBl project is split in several repositories so we decided to dispatch t
 ### powsybl-core [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-core.svg?sort=semver)](https://github.com/powsybl/powsybl-core/releases/)
 This [repository](https://github.com/powsybl/powsybl-core) provides the core features of the PowSyBl framework, such as the grid modeling, the support of several data exchange formats (CGMES, UCTE...), computation APIs (load flow, security analysis, sensitivity analysis, dynamic simulation...), time series.
 
-**Reviewers:** all great contributors are relevant as the first reviewer, the second review must be performed by a committer. This repository has many very different features, do not hesitate to ask the developers' community before.      
+**Reviewers:** all great contributors are relevant as reviewers. This repository has many very different features, do not hesitate to [ask the community for guidance](https://app.slack.com/client/TG8ALA0TB/CGAAPNWTY) before starting a development or when looking for a reviewer.  
 **Committers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [olperr1](https://github.com/olperr1), [zamarrenolm](https://github.com/zamarrenolm), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [rolnico](https://github.com/rolnico), [colineplqt](https://github.com/colineplqt)
 
 ### powsybl-diagram [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-diagram.svg?sort=semver)](https://github.com/powsybl/powsybl-diagram/releases/)
@@ -19,7 +19,7 @@ This [repository](https://github.com/powsybl/powsybl-diagram) provides modules t
 **Committers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [rolnico](https://github.com/rolnico)  
 
 ### powsybl-open-loadflow [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-open-loadflow.svg?sort=semver)](https://github.com/powsybl/powsybl-open-loadflow/releases/)
-This [repository](https://github.com/powsybl/powsybl-open-loadflow) provides an implementation of the LoadFlow API based on the [powsybl-math-native](powsybl-math-native.md) project.
+This [repository](https://github.com/powsybl/powsybl-open-loadflow) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
 
 **Reviewers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
 **Committers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
@@ -74,8 +74,8 @@ This [repository](https://github.com/powsybl/powsybl-distribution) helps to gene
 
 This [repository](https://github.com/powsybl/pypowsybl) provides a GraalVM integration of the PowSyBl libraries for Python developers.
 
-**Reviewers:** [geofjamg](https://github.com/geofjamg), [EtienneLt](https://github.com/EtienneLt), [colineplqt](https://github.com/colineplqt), [obrix](https://github.com/obrix), [bqth29](https://github.com/bqth29)  
-**Committers:** [geofjamg](https://github.com/geofjamg), [EtienneLt](https://github.com/EtienneLt), [obrix](https://github.com/obrix), [HugoKulesza](https://github.com/HugoKulesza), [Godelaine](https://github.com/Godelaine), [bqth29](https://github.com/bqth29)
+**Reviewers:** [geofjamg](https://github.com/geofjamg), [EtienneLt](https://github.com/EtienneLt), [colineplqt](https://github.com/colineplqt), [obrix](https://github.com/obrix), [bqth29](https://github.com/bqth29), [SGI-Landry](https://github.com/SGI-Landry)  
+**Committers:** [geofjamg](https://github.com/geofjamg), [EtienneLt](https://github.com/EtienneLt), [obrix](https://github.com/obrix), [HugoKulesza](https://github.com/HugoKulesza), [Godelaine](https://github.com/Godelaine), [bqth29](https://github.com/bqth29), [SGI-Landry](https://github.com/SGI-Landry)
 
 ### pypowsybl-notebooks
 
@@ -115,7 +115,7 @@ This [repository](https://github.com/powsybl/powsybl.github.io) contains the sou
 **Committers:** all the committers
 
 ### powsybl-tutorials
-This [repository](https://github.com/powsybl/powsybl-tutorials) contains the source code of the different [tutorials](../../pages/documentation/developer/tutorials/index.md) presented on this website.
+This [repository](https://github.com/powsybl/powsybl-tutorials) contains the source code of the different [tutorials](https://powsybl.readthedocs.io/projects/powsybl-tutorials/en/latest/) presented on this website.
 
 **Reviewers:** [So-Fras](https://github.com/So-Fras), [colineplqt](https://github.com/colineplqt), [rolnico](https://github.com/rolnico)   
 **Committers:** all the committers
@@ -153,17 +153,17 @@ This [repository](https://github.com/powsybl/powsybl-incubator) provides incubat
 **Reviewers:** all the committers
 
 ### github-ci
-This [repository](https://github.com/powsybl/github-ci) provides reusable workflows for running CIs and publishing releases
+This [repository](https://github.com/powsybl/github-ci) provides reusable workflows for running CIs and publishing releases, as well as shared GitHub Actions for the PowSyBl organization.
 
-**Reviewers:** [jonenst](https://github.com/jonenst), [antoinebhs](https://github.com/antoinebhs), [TheMaskedTurtle](https://github.com/TheMaskedTurtle), [achour94](https://github.com/achour94)  
-**Committers:** [jonenst](https://github.com/jonenst), [antoinebhs](https://github.com/antoinebhs)  
+**Reviewers:** [jonenst](https://github.com/jonenst), [antoinebhs](https://github.com/antoinebhs), [TheMaskedTurtle](https://github.com/TheMaskedTurtle), [achour94](https://github.com/achour94), [rolnico](https://github.com/rolnico)   
+**Committers:** [jonenst](https://github.com/jonenst), [antoinebhs](https://github.com/antoinebhs), [rolnico](https://github.com/rolnico)  
 
 ### powsybl-benchmark [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-benchmark.svg?sort=semver)](https://github.com/powsybl/powsybl-benchmark/releases/)
 This [repository](https://github.com/powsybl/powsybl-benchmark) provides various benchmarks for different PowSyBl modules, as
 well as the result for the most common workflows (security analysis, loadflow, SerDe, etc.).
 
 **Reviewers:** [geofjamg](https://github.com/geofjamg), [olperr1](https://github.com/olperr1), [rolnico](https://github.com/rolnico), [zamarrenolm](https://github.com/zamarrenolm), [NathanDissoubray](https://github.com/NathanDissoubray), [MatthieuSAUR](https://github.com/MatthieuSAUR)  
-**Committers:** [geofjamg](https://github.com/geofjamg), [olperr1](https://github.com/olperr1), [rolnico](https://github.com/rolnico), [zamarrenolm](https://github.com/zamarrenolm)
+**Committers:** [geofjamg](https://github.com/geofjamg), [olperr1](https://github.com/olperr1), [rolnico](https://github.com/rolnico), [zamarrenolm](https://github.com/zamarrenolm), [NathanDissoubray](https://github.com/NathanDissoubray)
 
 
 ## Other Java libraries
@@ -184,8 +184,8 @@ This [repository](https://github.com/powsybl/powsybl-case-datasource) provides n
 ### powsybl-metrix [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-metrix.svg?sort=semver)](https://github.com/powsybl/powsybl-metrix/releases/)
 This [repository](https://github.com/powsybl/powsybl-metrix) provides modules to run optimal power load flow on several network variants. Variants are generated through time series mapping on a base case.
 
-**Reviewers:** [marifunf](https://github.com/marifunf), [rolnico](https://github.com/rolnico), [klorel](https://github.com/klorel)    
-**Committers:** [rolnico](https://github.com/rolnico), [marifunf](https://github.com/marifunf), [klorel](https://github.com/klorel)
+**Reviewers:** [marifunf](https://github.com/marifunf), [rolnico](https://github.com/rolnico), [klorel](https://github.com/klorel), [MatthieuSAUR](https://github.com/MatthieuSAUR)  
+**Committers:** [rolnico](https://github.com/rolnico), [marifunf](https://github.com/marifunf), [klorel](https://github.com/klorel), [MatthieuSAUR](https://github.com/MatthieuSAUR)  
 
 ### powsybl-afs [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-afs.svg?sort=semver)](https://github.com/powsybl/powsybl-afs/releases/)
 This [repository](https://github.com/powsybl/powsybl-afs) provides a standardized way to organize the data for a power system study, called AFS (**A**pplication **F**ile **S**ystem). It supports some storage systems such as [MapDB](http://www.mapdb.org) or [Apache Cassandra](https://cassandra.apache.org). It is designed to be extensible using custom plugins to manage new types of data.

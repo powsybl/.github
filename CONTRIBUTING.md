@@ -80,13 +80,12 @@ Note that, during continuous integration, a check is performed to see if all com
 
 ### Contributing process
 
-
 Before you start coding, you have to agree with the [maintainers](MAINTAINERS.md) of the repository about the technical solution you will implement to make sure it will be aligned with the project guidelines.
 If you are not part of the development team, please join our [Slack](https://join.slack.com/t/powsybl/shared_invite/zt-36jvd725u-cnquPgZb6kpjH8SKh~FWHQ) and ask us on the `#first-time-contributors` channel to grant you developer rights in the PowSyBl organization.
 Once you do, you will receive an invitation to the PowSyBl organization. Accept it, and you will be able to clone the repository, create your own branch and commit your changes! 
 
 Once the development is done, you have to create a [pull request](https://help.github.com/en/articles/about-pull-requests):
-- Make sure you have updated the documentation: no Pull Request shall be merged without the associated documentation;
+- Make sure you have updated the documentation (Read The Docs and code comments at least for public classes and methods). No Pull Request shall be merged without the associated documentation;
 - Fill all the relevant sections of the template to give context to the reviewer;
 - Assign one or more reviewers, ideally the [maintainers](MAINTAINERS.md) of the repository;
 - Add the `PR: waiting-for-review` label and all other relevant labels;
@@ -98,6 +97,35 @@ The reviewer will review your proposal and:
 - Requests a change: your proposal cannot be merged as such. You need to fix it with respect to the different comments made by the reviewer.
 
 **Please note that, after the first review has been done, no force-push should be done on the Pull Request.** A force-push makes it more difficult for reviewers to follow the changes following their reviews.
+
+### AI-assisted contributions
+Note: these guidelines on the use of AI tools are still in development and are likely to be extended or modified over time.
+
+AI tools (e.g. LLMs or coding assistants) can be helpful when contributing to PowSyBl. We welcome their use, as long as contributions remain clear, maintainable, and aligned with the project guidelines.
+
+#### General expectations
+Regardless of whether the code was produced with the help of AI, it must adhere to the community's general rules and quality standards, as outlined in the [Contributing process section](#contributing-process). In particular, significant changes and substantial developments must first be discussed in an issue, and then split into several PRs if possible.  
+Commits must include a `Signed-off-by` trailer identifying the developer and not the AI tool, see [DCO](#DCO).  
+Developers remain fully responsible for their contribution, regardless of AI usage.
+Developers should ensure that they understand the purpose, behavior, and implications of the submitted code. This is also necessary for them to effectively review and discuss the code during the pull request review process.
+
+#### Quality standards
+AI-assisted contributions must meet the same standards as any other contribution:
+- Clearly describe the problem and the approach, using the dedicated issue and PR templates,
+- Include tests where applicable,
+- Update documentation if needed,
+- Follow coding style, project processes and project conventions.  
+
+Developers must review and validate all generated code. AI tools can produce incorrect, outdated, or insecure patterns.  
+
+Reviews are time-consuming for repository maintainers. AI should be a way to propose better contributions, not create a flood of substandard PRs.
+Contributions that don't respect the project standards may be closed by the maintainers.  
+
+#### The specific case of issues tagged with the "good first issue" label
+Issues tagged with the "good first issue" label are intended to help newcomers start discovering the PowSyBl ecosystem.  
+They can be seen as training exercises.
+Using AI on these issues adds little to no value. Contributors are therefore encouraged to solve these issues themselves.
+
 
 ### Continuous Integration
 The Continuous Integration (CI) runs automatically when a pull request is opened, or a commit is pushed. The CI helps us maintain the quality of the project with automatic checks:
@@ -137,12 +165,13 @@ The PR must include a justification, which may be based on:
 
 ### Vote to Grant Committer Rights
 
-PowSyBl Committers can vote on adding a new Committer or expanding the rights of an existing Committer.  
+PowSyBl Committers can vote on whether to add a new Committer to a repository or whether to expand the rights of an existing Committer to another repository.  
+For a given repository, the voters are:
+- The TSC members;
+- And the existing Committers of the repository.  
 
-If Committers are requesting additional rights (on other repositories), they should abstain from voting on their own requests.  
-
-The poll will remain open for at least one week, during which time existing Committers will be notified and can vote "Yes" or "No."  
-A quorum (50% + 1 of the total number of Committers) is required for the vote to be valid.
+The poll will remain open for at least one week, during which time voters will be notified and can vote "Yes" or "No."  
+A quorum (50% + 1 of the total number of voters) is required for the vote to be valid.
 If a majority of respondents support the request, the PR is merged, and the requester gains the requested rights. Otherwise, the PR is closed without merging.  
 
 Exceptions:
