@@ -22,7 +22,7 @@ This [repository](https://github.com/powsybl/powsybl-diagram) provides modules t
 This [repository](https://github.com/powsybl/powsybl-open-loadflow) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
 
 **Reviewers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
-**Committers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti)  
+**Committers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
 
 ### powsybl-open-loadflow-gpu 
 This [repository](https://github.com/powsybl/powsybl-open-loadflow-gpu) is a research project aimed at adding a GPU-based solver to OpenLoadFlow, complementing the existing CPU-based solver. The initial use cases are: accelerating security and sensitivity analysis through massive parallelization of contingencies, and enabling more efficient integration into AI/GPU training workflows.
