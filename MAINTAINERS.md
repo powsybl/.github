@@ -88,7 +88,7 @@ This [repository](https://github.com/powsybl/pypowsybl-notebooks) provides some 
 
 This [repository](https://github.com/powsybl/pypowsybl-jupyter) contains widgets for pypowsybl in Jupyter notebooks.
 
-**Committers:** [flo-dup](https://github.com/flo-dup), [rolnico](https://github.com/rolnico) 
+**Committers:** [flo-dup](https://github.com/flo-dup), [rolnico](https://github.com/rolnico), [Hyralc](https://github.com/hyralc)
 
 ## Julia librairies
 
