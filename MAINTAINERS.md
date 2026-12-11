@@ -15,11 +15,11 @@ This [repository](https://github.com/powsybl/powsybl-core) provides the core fea
 ### powsybl-diagram [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-diagram.svg?sort=semver)](https://github.com/powsybl/powsybl-diagram/releases/)
 This [repository](https://github.com/powsybl/powsybl-diagram) provides modules to generate single-line diagrams and network graph diagrams.
 
-**Reviewers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [AAJELLAL](https://github.com/AAJELLAL), [antoinebhs](https://github.com/antoinebhs), [EstherDarkish](https://github.com/EstherDarkish), [klesaulnier](https://github.com/klesaulnier), [Meklo](https://github.com/Meklo), [sBouzols](https://github.com/sBouzols), [SlimaneAmar](https://github.com/SlimaneAmar), [souissimai](https://github.com/souissimai), [etiennehomer](https://github.com/etiennehomer)  
-**Committers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [rolnico](https://github.com/rolnico)  
+**Reviewers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [AAJELLAL](https://github.com/AAJELLAL), [antoinebhs](https://github.com/antoinebhs), [EstherDarkish](https://github.com/EstherDarkish), [klesaulnier](https://github.com/klesaulnier), [Meklo](https://github.com/Meklo), [sBouzols](https://github.com/sBouzols), [SlimaneAmar](https://github.com/SlimaneAmar), [souissimai](https://github.com/souissimai), [etiennehomer](https://github.com/etiennehomer), [Hyralc](https://github.com/hyralc)  
+**Committers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [rolnico](https://github.com/rolnico), [Hyralc](https://github.com/hyralc)  
 
-### powsybl-open-loadflow [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-open-loadflow.svg?sort=semver)](https://github.com/powsybl/powsybl-open-loadflow/releases/)
-This [repository](https://github.com/powsybl/powsybl-open-loadflow) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
+### powsybl-network-analysis [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-network-analysis.svg?sort=semver)](https://github.com/powsybl/powsybl-network-analysis/releases/)
+This [repository](https://github.com/powsybl/powsybl-network-analysis) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
 
 **Reviewers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
 **Committers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti)  
@@ -213,7 +213,7 @@ This [repository](https://github.com/powsybl/powsybl-eurostag) allows importing 
 **Committers:** [geofjamg](https://github.com/geofjamg)  
 
 ### powsybl-open-loadflow-knitro-solver [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-open-loadflow-knitro-solver.svg?sort=semver)](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver/releases/)
-This [repository](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver) is an extension to [PowSyBl Open Load Flow](https://github.com/powsybl/powsybl-open-loadflow)
+This [repository](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver) is an extension to [PowSyBl network analysis](https://github.com/powsybl/powsybl-network-analysis)
 allowing to solve the load flow equations with the non-linear solver Knitro instead of the default Newton-Raphson method.
 
 **Reviewers:** [p-arvy](https://github.com/p-arvy), [Hadrien-Godard](https://github.com/Hadrien-Godard), [jeanneArchambault](https://github.com/jeanneArchambault), [amakhen](https://github.com/amakhen), [mdeboute](https://github.com/mdeboute), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix)  
@@ -277,8 +277,8 @@ This [repository](https://github.com/powsybl/powsybl-single-line-diagram-server)
 ### powsybl-network-viewer
 This [repository](https://github.com/powsybl/powsybl-network-viewer) provides a service to display network-area diagrams, single-line diagrams and the substations, voltage levels and lines on a map.
 
-**Reviewers:** [flo-dup](https://github.com/flo-dup), [jonenst](https://github.com/jonenst), [etiennehomer](https://github.com/etiennehomer), [rolnico](https://github.com/rolnico) , [AAJELLAL](https://github.com/AAJELLAL), [antoinebhs](https://github.com/antoinebhs), [EstherDarkish](https://github.com/EstherDarkish), [klesaulnier](https://github.com/klesaulnier), [Meklo](https://github.com/Meklo), [sBouzols](https://github.com/sBouzols), [SlimaneAmar](https://github.com/SlimaneAmar), [souissimai](https://github.com/souissimai), [massimo-ferraro](https://github.com/massimo-ferraro), [Arnaud Marant](https://github.com/amarant)    
-**Committers:** [flo-dup](https://github.com/flo-dup), [jonenst](https://github.com/jonenst), [etiennehomer](https://github.com/etiennehomer), [rolnico](https://github.com/rolnico), [SlimaneAmar](https://github.com/SlimaneAmar), [Arnaud Marant](https://github.com/amarant)
+**Reviewers:** [flo-dup](https://github.com/flo-dup), [jonenst](https://github.com/jonenst), [etiennehomer](https://github.com/etiennehomer), [rolnico](https://github.com/rolnico) , [AAJELLAL](https://github.com/AAJELLAL), [antoinebhs](https://github.com/antoinebhs), [EstherDarkish](https://github.com/EstherDarkish), [klesaulnier](https://github.com/klesaulnier), [Meklo](https://github.com/Meklo), [sBouzols](https://github.com/sBouzols), [SlimaneAmar](https://github.com/SlimaneAmar), [souissimai](https://github.com/souissimai), [massimo-ferraro](https://github.com/massimo-ferraro), [Arnaud Marant](https://github.com/amarant), [Hyralc](https://github.com/hyralc)      
+**Committers:** [flo-dup](https://github.com/flo-dup), [jonenst](https://github.com/jonenst), [etiennehomer](https://github.com/etiennehomer), [rolnico](https://github.com/rolnico), [SlimaneAmar](https://github.com/SlimaneAmar), [Arnaud Marant](https://github.com/amarant), [Hyralc](https://github.com/hyralc)
 
 ### powsybl-ws-commons
 This [repository](https://github.com/powsybl/powsybl-ws-commons) provides commons for web services.
