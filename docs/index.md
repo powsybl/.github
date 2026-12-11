@@ -31,9 +31,9 @@ The 🚂 repositories are released every two to three months through a [release 
  <br/>
 
 ## 👩‍💻 Simulators
-- 🚂 **powsybl-open-loadflow**: implementation for loadflow, security analysis and sensitivity analysis 
-	- [Documentation](https://powsybl.readthedocs.io/projects/powsybl-open-loadflow) 
-	- [GitHub repository](https://github.com/powsybl/powsybl-open-loadflow)
+- 🚂 **powsybl-network-analysis**: implementation for loadflow, security analysis and sensitivity analysis 
+	- [Documentation](https://powsybl.readthedocs.io/projects/powsybl-network-analysis) 
+	- [GitHub repository](https://github.com/powsybl/powsybl-network-analysis)
 - 🚂 **powsybl-dynawo**: integration module for [DynaFlow](https://dynawo.github.io/about/dynaflow) ([load flow simulations](inv:powsyblcore:std:doc#simulation/loadflow/index)) and [DynaWaltz](https://dynawo.github.io/about/dynawaltz) ([time domain simulations](inv:powsyblcore:std:doc#simulation/dynamic/index))
 	- [Documentation](https://powsybl.readthedocs.io/projects/powsybl-dynawo)
 	- [GitHub repository](https://github.com/powsybl/powsybl-dynawo)
