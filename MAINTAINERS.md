@@ -18,8 +18,8 @@ This [repository](https://github.com/powsybl/powsybl-diagram) provides modules t
 **Reviewers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [AAJELLAL](https://github.com/AAJELLAL), [antoinebhs](https://github.com/antoinebhs), [EstherDarkish](https://github.com/EstherDarkish), [klesaulnier](https://github.com/klesaulnier), [Meklo](https://github.com/Meklo), [sBouzols](https://github.com/sBouzols), [SlimaneAmar](https://github.com/SlimaneAmar), [souissimai](https://github.com/souissimai), [etiennehomer](https://github.com/etiennehomer)  
 **Committers:** [flo-dup](https://github.com/flo-dup), [geofjamg](https://github.com/geofjamg), [So-Fras](https://github.com/So-Fras), [rolnico](https://github.com/rolnico)  
 
-### powsybl-open-loadflow [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-open-loadflow.svg?sort=semver)](https://github.com/powsybl/powsybl-open-loadflow/releases/)
-This [repository](https://github.com/powsybl/powsybl-open-loadflow) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
+### powsybl-network-analysis [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-network-analysis.svg?sort=semver)](https://github.com/powsybl/powsybl-network-analysis/releases/)
+This [repository](https://github.com/powsybl/powsybl-network-analysis) provides an implementation of the LoadFlow API based on the [powsybl-math-native](https://github.com/powsybl/powsybl-math-native) project.
 
 **Reviewers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti), [bperr](https://github.com/bperr)  
 **Committers:** [geofjamg](https://github.com/geofjamg), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix), [vidaldid-rte](https://github.com/vidaldid-rte), [SylvestreSakti](https://github.com/SylvestreSakti)  
@@ -213,7 +213,7 @@ This [repository](https://github.com/powsybl/powsybl-eurostag) allows importing 
 **Committers:** [geofjamg](https://github.com/geofjamg)  
 
 ### powsybl-open-loadflow-knitro-solver [![GitHub release](https://img.shields.io/github/release/powsybl/powsybl-open-loadflow-knitro-solver.svg?sort=semver)](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver/releases/)
-This [repository](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver) is an extension to [PowSyBl Open Load Flow](https://github.com/powsybl/powsybl-open-loadflow)
+This [repository](https://github.com/powsybl/powsybl-open-loadflow-knitro-solver) is an extension to [PowSyBl network analysis](https://github.com/powsybl/powsybl-network-analysis)
 allowing to solve the load flow equations with the non-linear solver Knitro instead of the default Newton-Raphson method.
 
 **Reviewers:** [p-arvy](https://github.com/p-arvy), [Hadrien-Godard](https://github.com/Hadrien-Godard), [jeanneArchambault](https://github.com/jeanneArchambault), [amakhen](https://github.com/amakhen), [mdeboute](https://github.com/mdeboute), [jeandemanged](https://github.com/jeandemanged), [obrix](https://github.com/obrix)  

@@ -12,7 +12,7 @@ Points below detail the policy that determines in our repositories which branche
 
 The default branch is named `main` and is protected. Commits can be merged only via pull requests passing different checks:
 - Compiling through Ubuntu OS, macOS and Windows OS without failing
-- Having a testing coverage greater than 90% for powsybl-open-loadflow and powsybl-diagram, 80% for the other repositories
+- Having a testing coverage greater than 90% for powsybl-network-analysis and powsybl-diagram, 80% for the other repositories
 - Succeeding in Sonarcloud checks without blocking failures (rules available [here](https://sonarcloud.io/organizations/powsybl-ci-github/rules))
 - At least one reviewer, different from the pull request's author, must have approved the pull request
 - Each commit must be signed correctly
@@ -51,7 +51,7 @@ On average, it is up for two weeks.
 
 Our release train consists of the release of:
 - [powsybl-core and its submodules](https://github.com/powsybl/powsybl-core)
-- [powsybl-open-loadflow](https://github.com/powsybl/powsybl-open-loadflow)
+- [powsybl-network-analysis](https://github.com/powsybl/powsybl-network-analysis)
 - [powsybl-diagram and its submodules](https://github.com/powsybl/powsybl-diagram)
 - [powsybl-dynawo and its submodules](https://github.com/powsybl/powsybl-dynawo)
 - [pypowsybl](https://github.com/powsybl/pypowsybl)
