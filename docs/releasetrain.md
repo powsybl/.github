@@ -4,7 +4,7 @@ The release train consists of six repositories that are released every two to th
 
 - [powsybl-core](https://github.com/powsybl/powsybl-core)
 - [powsybl-diagram](https://github.com/powsybl/powsybl-diagram)
-- [powsybl-open-loadflow](https://github.com/powsybl/powsybl-open-loadflow)
+- [powsybl-network-analysis](https://github.com/powsybl/powsybl-network-analysis)
 - [powsybl-dynawo](https://github.com/powsybl/powsybl-dynawo)
 - [powsybl-entsoe](https://github.com/powsybl/powsybl-entsoe)
 - [powsysbl-open-rao](https://github.com/powsybl/powsybl-open-rao)
